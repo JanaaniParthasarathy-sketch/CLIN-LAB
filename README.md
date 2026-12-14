@@ -30,3 +30,5 @@ If you are developing a production application, we recommend enabling type-aware
 ```
 
 See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+# CLIN-LAB
+ClinLab is an interactive laboratory management and virtual laboratory platform featuring CBC test simulations, a 2D blood smear microscope, experiment tracking, and Firebase-powered data management.
